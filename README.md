@@ -31,7 +31,7 @@ Ein modernes Verwaltungstool für Comic- und Buchsammlungen.
       "py -m pip install customtkinter pillow"
 
 
-
+---
 
 Eng:
 
