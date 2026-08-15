@@ -2,7 +2,7 @@
 EN: Book &amp; Comic Collection Manager  DE: Manager für Buch- &amp; Comic-Sammlungen
 
 
-###DE:
+### DE:
 
 BookComicSort (BCS) 
 
@@ -33,7 +33,7 @@ Ein modernes Verwaltungstool für Comic- und Buchsammlungen.
 
 ---
 
-###Eng:
+### Eng:
 
 
 BookComicSort (BCS) 
