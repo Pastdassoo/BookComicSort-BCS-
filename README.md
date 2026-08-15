@@ -22,13 +22,16 @@ Ein modernes Verwaltungstool für Comic- und Buchsammlungen.
   Voraussetzungen
     Du benötigst Python (Ich habe es in Version 3.12 Entwickelt) auf deinem Windows-Rechner.
     Die folgenden Bibliotheken müssen installiert sein (siehe requirements.txt):
-      - "customtkinter"
-      - "Pillow" (PIL)
+     
+     
+   - "customtkinter"
+   - "Pillow" (PIL)
 
   Installation & Start
     1. Lade den Code herunter.
     2. Installiere die Abhängigkeiten über die CMD:
-      "py -m pip install customtkinter pillow"
+    
+      py -m pip install customtkinter pillow
 
 
 ---
@@ -65,5 +68,6 @@ Installation & Startup
   1. Download the source code.
 
   2.Install the dependencies via the Command Prompt (CMD):
-    "py -m pip install customtkinter pillow"
+  
+    py -m pip install customtkinter pillow
 
