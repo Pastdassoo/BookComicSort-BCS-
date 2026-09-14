@@ -128,10 +128,10 @@ class EditWindow(ctk.CTkToplevel):
             preis_raw = self.fields["preis"].get().replace(",", ".") or "0"
             
             try: anzahl = int(anzahl_raw)
-            except ValueError: raise ValueError(f"Ungültige Anzahl '{anzahl_raw}'.")
+            except ValueError: raise ValueError(f"Ungültige Anzahl '{anzahl_raw}' bitte eine Zahl.")
                 
             try: preis = float(preis_raw)
-            except ValueError: raise ValueError(f"Ungültiger Preis '{preis_raw}'.")
+            except ValueError: raise ValueError(f"Ungültiger Preis '{preis_raw}' bitte eine Zahl.")
 
             data = (
                 name, self.fields["nummer"].get(), self.fields["marke"].get(),
@@ -148,7 +148,7 @@ class EditWindow(ctk.CTkToplevel):
                 bildpfad=?, wunschliste=? WHERE id=?
             """, data)
             self.parent.db.conn.commit()
-            messagebox.showinfo("Erfolg", "Änderungen erfolgreich gespeichert!")
+            messagebox.showinfo("Jaaa", "Änderungen erfolgreich gespeichert!")
             self.callback()
             self.destroy()
         except Exception as e:
